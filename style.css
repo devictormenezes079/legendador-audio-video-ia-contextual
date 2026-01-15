@@ -1,0 +1,27 @@
+/* style.css */
+.main {
+    background-color: #f5f7f9;
+}
+
+/* Estilizando o botão do Streamlit */
+div.stButton > button {
+    width: 100%;
+    border-radius: 8px;
+    height: 3em;
+    background-color: #FF4B4B;
+    color: white;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+div.stButton > button:hover {
+    background-color: #ff3333;
+    border: none;
+    color: white;
+}
+
+/* Melhorando a aparência das áreas de texto */
+.stTextArea textarea {
+    border-radius: 10px;
+}
